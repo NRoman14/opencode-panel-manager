@@ -1,1 +1,1 @@
-export * from "../shared/host-navigation.ts";
+export * from "./lib/host-navigation.ts";

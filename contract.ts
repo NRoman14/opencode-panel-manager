@@ -1,1 +1,1 @@
-export * from "../shared/panels/contract.ts";
+export * from "./lib/panels/contract.ts";

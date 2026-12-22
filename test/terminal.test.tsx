@@ -11,8 +11,8 @@ import { dockLayout } from "../docking.ts";
 import { clone, leaves, moveTab, NATIVE_SIDEBAR, placements, presets, type Layout, type LayoutSettings } from "../layout.ts";
 import manager from "../tui.tsx";
 import { getPanelRegistry } from "../registry.ts";
-import { activityFixture } from "../../session-info/test/fixture.ts";
-import { getDocumentRegistry } from "../../shared/documents.ts";
+import { activityFixture } from "./fixture.ts";
+import { getDocumentRegistry } from "../lib/documents.ts";
 
 test("el adaptador coloca el chat, entrega clics y restaura exactamente su tamaño proporcional", async () => {
   const terminal = await createTestRenderer({ width: 120, height: 40 });

@@ -1,0 +1,9 @@
+{
+  "source": "opencode-personal-shared",
+  "files": [
+    "documents.ts",
+    "host-navigation.ts",
+    "panels/contract.ts",
+    "panels/registry.ts"
+  ]
+}

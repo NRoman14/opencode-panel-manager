@@ -1,1 +1,1 @@
-export * from "../shared/panels/registry.ts";
+export * from "./lib/panels/registry.ts";

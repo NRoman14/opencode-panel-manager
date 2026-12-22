@@ -1,5 +1,5 @@
-import type { FocusTarget } from "../shared/panels/contract.ts";
-export type { FocusTarget } from "../shared/panels/contract.ts";
+import type { FocusTarget } from "./lib/panels/contract.ts";
+export type { FocusTarget } from "./lib/panels/contract.ts";
 /** Columns left to right; stacked panels top to bottom. No wrap at the edges. */
 export function createPanelNavigation(targets: () => readonly FocusTarget[]) {
   const ordered = () => [...targets()].sort((a, b) => a.x - b.x || a.y - b.y || a.id.localeCompare(b.id));

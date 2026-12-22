@@ -9,12 +9,20 @@
     "./registry": "./registry.ts"
   },
   "scripts": {
-    "test": "node --test test/*.test.ts"
+    "test": "node --test ./test/contract.test.ts ./test/docking.test.ts ./test/focus.test.ts ./test/host-navigation.test.ts ./test/layout.test.ts ./test/navigation.test.ts ./test/service.test.ts ./test/tabs.test.ts",
+    "typecheck": "tsc -p tsconfig.json"
   },
   "peerDependencies": {
     "@opencode/plugin": "2.6.4",
     "@opentui/core": "0.9.18",
     "@opentui/solid": "0.9.18",
     "solid-js": "1.9.17"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "24.19.5"
   }
 }

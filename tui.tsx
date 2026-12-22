@@ -10,7 +10,7 @@ import { dockNativeSidebar, type NativeSidebarDock } from "./native-sidebar.ts";
 import { createPanelNavigation, type FocusTarget } from "./navigation.ts";
 import { containsFocus, focusSessionInput, nativeTargets } from "./host-navigation.ts";
 import { focusPanelAfterMount, watchPanelFocus, type FocusRenderer } from "./focus.ts";
-import { getDocumentRegistry } from "../shared/documents.ts";
+import { getDocumentRegistry } from "./lib/documents.ts";
 
 export default Plugin.define({
   id: "panel-manager",
