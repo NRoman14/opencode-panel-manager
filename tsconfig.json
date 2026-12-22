@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "jsxImportSource": "@opentui/solid",
+    "allowImportingTsExtensions": true,
+    "module": "ESNext",
+    "strict": true,
+    "moduleResolution": "Bundler",
+    "jsx": "preserve",
+    "target": "ES2023",
+    "noEmit": true,
+    "lib": [
+      "ES2023",
+      "DOM"
+    ]
+  },
+  "include": [
+    "*.ts",
+    "*.tsx"
+  ]
+}
